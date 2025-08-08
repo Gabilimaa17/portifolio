@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(199, 247, 240);
+}
+h1{
+   
+    font-size: 36px;
+    color: rgb(132, 100, 190);
+background-color: rgb(7, 9, 75);
+  margin: 20;
+}
+.sub10{
+    font-size: 30px;
+    color: rgb(168, 127, 233);
+   
+}
+#sub1{
+    font-size: 30px;
+    color: rgb(168, 127, 233);
+}
+.paragráfo{
+    font-size: 30px;
+    color:rgb(168, 127, 233);
+}
+.frase1{
+    font-size: 20px;
+    color: rgb(126, 138, 196);
+}
+.frase{
+    font-size: 20px;
+color: rgb(126, 138, 196);
+}
+.frase2{
+    font-size: 23;
+    color: rgb(126, 138, 196);
+}
+.foto{
+    border-radius: 10%;
+}
+.frase3{
+    font-size: 20;
+    color:   rgb(126, 138, 196);
